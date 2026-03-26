@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Attendance Management System
 
 ## Installation
@@ -16,3 +17,7 @@
 - Attendance tracking with session filtering
 - Department and course management
 - Advanced reporting with export
+=======
+# students_attendance_management_system
+This is the repository of my final project.
+>>>>>>> 231c3a48d18d6b049b33c75ecca263a8fa0ae110
