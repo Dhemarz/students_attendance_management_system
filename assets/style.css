@@ -1,0 +1,257 @@
+/* ========== GLOBAL RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* ========== BODY BACKGROUND ========== */
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ========== LOGIN CONTAINER ========== */
+.login {
+    max-width: 400px;
+    width: 100%;
+    background: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* ========== IMAGE ICON STYLING ========== */
+.login h1 {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Target any image inside the login header */
+.login h1 img {
+    width: 10px;           /* Fixed width – icon size */
+    height: 10px;          /* Fixed height – icon size */
+    object-fit: contain;   /* Ensures the image fits without distortion */
+    display: block;
+    border-radius: 8px;    /* Optional: rounded corners */
+}
+
+/* If the image is used elsewhere, you can also use a class */
+.icon-image {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* ========== CARD STYLES ========== */
+.card, .register {
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 25px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 50px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* ========== FOOTER NOTE ========== */
+.footer-note {
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* ========== RESPONSIVE ADJUSTMENTS ========== */
+@media (max-width: 480px) {
+    .login {
+        padding: 30px 20px;
+    }
+    
+    .login h1 img {
+        width: 40px;         /* Slightly smaller on mobile */
+        height: 40px;
+    }
+    
+    h2 {
+        font-size: 1.3rem;
+    }
+}
+/* ========== FONT AWESOME ICON STYLING ========== */
+
+/* General icon styling */
+i, .fa-solid, .fa-regular, .fa-light, .fa-thin, .fa-duotone {
+    font-size: inherit;        /* Inherit from parent text */
+    line-height: 1;            /* Prevent extra vertical space */
+    vertical-align: middle;     /* Align with text */
+    display: inline-block;
+}
+
+/* Icon in headings */
+h1 i, h2 i, h3 i, .page-header i {
+    font-size: 1.2em;           /* Slightly larger than heading text */
+    margin-right: 0.3rem;
+    color: #667eea;              /* Default accent color */
+}
+
+/* Login page header icon */
+.login-card h1 i {
+    font-size: 2.5rem;
+    display: block;
+    margin: 0 auto 1rem;
+    color: #764ba2;
+}
+
+/* Sidebar icons */
+.sidebar nav ul li a i {
+    width: 1.5rem;               /* Fixed width for alignment */
+    text-align: center;
+    font-size: 1.2rem;
+    color: #cbdbe9;               /* Default sidebar icon color */
+    transition: color 0.2s;
+}
+
+.sidebar nav ul li a:hover i,
+.sidebar nav ul li a.active i {
+    color: white;
+}
+
+/* Button icons */
+.btn-primary i, .btn-success i, .btn-danger i, .btn-secondary i {
+    margin-right: 0.3rem;
+    font-size: 1rem;
+}
+
+/* Icon-only buttons (e.g., edit/delete) */
+.btn-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.btn-icon i {
+    margin: 0;
+}
+
+.btn-icon:hover {
+    background: rgba(0,0,0,0.05);
+}
+
+/* Status icons */
+.icon-present {
+    color: #28a745;
+}
+
+.icon-absent {
+    color: #dc3545;
+}
+
+.icon-warning {
+    color: #ffc107;
+}
+
+/* Loading spinner animation */
+.fa-spinner {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Card action icons (edit/delete) */
+.action-links i {
+    margin-right: 0.2rem;
+}
+
+.edit-link i {
+    color: #1f6fd0;
+}
+
+.delete-link i {
+    color: #dc3545;
+}
+
+/* Table header icons */
+th i {
+    margin-left: 0.3rem;
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+/* Badge icons */
+.badge i {
+    margin-right: 0.2rem;
+    font-size: 0.8rem;
+}
+
+/* Footer icons */
+.footer-note i {
+    margin-right: 0.3rem;
+    color: #6c757d;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    h1 i {
+        font-size: 1.5rem;
+    }
+    
+    .sidebar nav ul li a i {
+        width: 1.2rem;
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,29 @@
+# Configuration files
+config.php
+*.local
+*.ini
+
+# Uploaded files
+uploads/faces/*
+!uploads/faces/.gitkeep
+
+# Database credentials
+.env
+*.sql
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/*.log
+*.log
+
+# Temporary files
+*.tmp
+*.cache
